@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" translate="no">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover" />
+        <meta name="theme-color" content="#f5f1e8" />
+        <title>Embedded Admin Sample</title>
+        <link rel="stylesheet" href="./style.css" />
+    </head>
+    <body>
+        <main class="page">
+            <section class="card hero">
+                <p class="eyebrow">Embedded Admin Sample</p>
+                <h1>Authentication and parent window messaging.</h1>
+                <p class="lede">
+                    This example authenticates the embedded app,
+                    and sends `toast` and `immersive-mode` messages to the parent admin.
+                </p>
+            </section>
+
+            <section class="grid">
+                <article class="card">
+                    <h2>Embed context</h2>
+                    <dl class="meta">
+                        <div>
+                            <dt>restaurant_id</dt>
+                            <dd id="restaurant-id">Loading...</dd>
+                        </div>
+                        <div>
+                            <dt>app_id</dt>
+                            <dd id="app-id">Loading...</dd>
+                        </div>
+                        <div>
+                            <dt>host mode</dt>
+                            <dd id="host-mode">Loading...</dd>
+                        </div>
+                    </dl>
+                </article>
+
+                <article class="card">
+                    <h2>Auth state</h2>
+                    <p class="status" id="auth-badge">Waiting to start</p>
+                    <p class="muted" id="auth-message">The sample will authenticate as soon as the page loads.</p>
+                </article>
+            </section>
+
+            <section class="card">
+                <h2>Parent window messages</h2>
+                <p class="muted">
+                    These buttons show the only two parent-window messages kept in the example.
+                </p>
+                <div class="actions">
+                    <button type="button" id="toast-button">Send toast message</button>
+                    <button type="button" class="secondary" id="immersive-button">Enable immersive mode</button>
+                </div>
+                <p class="hint" id="host-note"></p>
+                <p class="muted message-log" id="message-log"></p>
+            </section>
+        </main>
+        <script defer src="./script.js"></script>
+    </body>
+</html>

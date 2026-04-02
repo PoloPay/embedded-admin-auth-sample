@@ -1,0 +1,29 @@
+{
+    "name": "embedded-admin-auth-sample",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "start:frontend": "sirv frontend --no-clear -s --port 8083",
+        "start:backend": "tsx backend/src/app.ts",
+        "dev": "concurrently -k \"npm:start:frontend\" \"npm:start:backend\"",
+        "type-check": "tsc --project backend/tsconfig.json --noEmit"
+    },
+    "dependencies": {
+        "concurrently": "^9.1.2",
+        "cookie-parser": "^1.4.7",
+        "cors": "^2.8.5",
+        "dotenv": "^16.4.5",
+        "express": "^4.21.2",
+        "jsonwebtoken": "^9.0.2",
+        "sirv-cli": "^2.0.2"
+    },
+    "devDependencies": {
+        "@types/cookie-parser": "^1.4.8",
+        "@types/cors": "^2.8.19",
+        "@types/express": "^5.0.3",
+        "@types/jsonwebtoken": "^9.0.10",
+        "@types/node": "^24.5.2",
+        "tsx": "^4.20.5",
+        "typescript": "^5.9.2"
+    }
+}
